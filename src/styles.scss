@@ -1,2 +1,151 @@
 @import "tailwindcss";
 
+/* ==========================================================
+   PORTFOLIO COLORS: navy, white and light grey
+   Changes colors only. Delete this block to undo everything.
+   ========================================================== */
+
+:root {
+  /* Page and surfaces */
+  --color-slate-900: #ffffff;   /* menu bar */
+  --color-slate-800: #f7f7f8;   /* page background */
+  --color-blue-900:  #f7f7f8;   /* page background */
+  --color-gray-800:  #e9edf3;   /* behind photos */
+  --color-gray-700:  #d9dbde;   /* empty part of skill bars */
+
+  /* Text (this theme is light, so "white" text becomes near-black) */
+  --color-white:     #17191c;   /* headings */
+  --color-blue-100:  #17191c;   /* main heading */
+  --color-gray-200:  #3c4046;   /* paragraphs */
+  --color-gray-300:  #3c4046;   /* paragraphs, menu links */
+  --color-gray-400:  #5a5f66;   /* secondary text */
+
+  /* Main color: deep navy */
+  --color-blue-400:   #1f3557;
+  --color-blue-500:   #1f3557;
+  --color-purple-400: #1f3557;
+  --color-purple-500: #1f3557;
+  --color-purple-600: #1f3557;
+  --color-green-400:  #1f3557;
+  --color-green-500:  #1f3557;
+  --color-cyan-400:   #1f3557;
+  --color-cyan-500:   #1f3557;
+  --color-red-400:    #1f3557;
+  --color-red-500:    #1f3557;
+  --color-pink-400:   #1f3557;
+  --color-yellow-400: #1f3557;
+  --color-yellow-500: #1f3557;
+  --color-indigo-400: #1f3557;
+  --color-indigo-600: #1f3557;
+
+  /* Main color on hover */
+  --color-blue-600:   #14243d;
+  --color-purple-700: #14243d;
+}
+
+/* Page, sections, cards and footer */
+body {
+  color: #17191c;
+  background: #f7f7f8;
+}
+.min-h-screen.bg-gradient-to-br {
+  background-image: none;
+  background-color: #f7f7f8;
+}
+section.bg-white\/5 {
+  background-color: #f0f1f2;
+}
+div.bg-white\/5,
+div.bg-white\/5:hover {
+  background-color: #ffffff;
+}
+footer,
+footer .bg-slate-900 {
+  background-color: #eeeff1 !important;
+}
+
+/* Form fields */
+input.bg-white\/5,
+textarea.bg-white\/5 {
+  background-color: #ffffff;
+  border-color: #898e95;
+}
+
+/* White text on navy buttons and icon squares */
+.from-blue-500.to-purple-600,
+.from-blue-500.to-purple-600 .text-white,
+.bg-gradient-to-br.flex .text-white,
+.hover\:bg-blue-400:hover,
+.group:hover .group-hover\:text-white {
+  color: #ffffff !important;
+}
+
+/* Icon squares */
+.bg-gradient-to-br.flex {
+  background-image: none !important;
+  background-color: #1f3557;
+}
+
+/* Skill bars and timeline line */
+.h-2.bg-gradient-to-r,
+.w-0\.5.bg-gradient-to-b {
+  background-image: none !important;
+  background-color: #1f3557 !important;
+}
+
+/* Soft blue details: timeline dots, line under "About Me", current menu page */
+.w-4.h-4.rounded-full,
+.w-24.h-1 {
+  background-image: none !important;
+  background-color: #7d9cc4 !important;
+}
+nav a.text-blue-400.border-blue-400 {
+  color: #1f3557;
+  border-color: #7d9cc4 !important;
+}
+
+/* Photo: white ring, soft blue shapes, white badges */
+.border-transparent.bg-gradient-to-r.p-1 {
+  background-image: none !important;
+  background-color: #ffffff !important;
+}
+.animate-pulse.absolute,
+.animate-bounce.absolute {
+  background-image: none !important;
+  background-color: #7d9cc4 !important;
+}
+.animate-float,
+.animate-float-delayed {
+  background-color: #ffffff !important;
+}
+
+/* Project cards: technology tags and the label on the photo */
+span.text-xs.rounded-md {
+  color: #17191c !important;
+  background-color: #e9edf3 !important;
+}
+span.text-xs.rounded-full {
+  color: #17191c !important;
+  background-color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+/* "Technologies I Use" squares */
+.w-16[class*="-500\/20"] {
+  background-color: #dfe6ef;
+}
+.w-16.bg-cyan-500\/20 span {
+  font-variant-emoji: text;     /* lets the Azure cloud icon use the navy color */
+}
+
+/* "Currently Available" card and dot */
+.from-green-500\/10 {
+  background-image: none !important;
+  background-color: #ffffff;
+}
+.border-green-400\/20 {
+  border-color: #dee6f0;
+}
+.bg-green-400 {
+  background-color: #5b82b5;
+}
